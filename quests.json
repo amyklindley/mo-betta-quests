@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org/wiki/Category:Quests",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "quests": [
   {
    "title": "A Letter for Munir Halabi",
@@ -16,7 +16,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Munir Halabi",
     "Quessith Velgarrith"
@@ -35,7 +35,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mierra Willowshade; a wasp drone; Guard Halfsies; Chef Violyn"
    ]
@@ -53,7 +53,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Night Terror",
     "Witcher Sayyaad"
@@ -72,7 +72,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Klavel Sul",
     "Various"
@@ -130,7 +130,7 @@
      "part": "The Houses"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Toilmaster Verith",
     "Toilmistress Rallvessa"
@@ -149,7 +149,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items ="
    ]
@@ -182,7 +182,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a coin collector; a quiet fence"
    ]
@@ -198,7 +198,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": []
   },
   {
@@ -351,7 +351,7 @@
      "part": "Part 4 - Req. lvl 15+ - The Mysterious Robed Figure"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Captain Keyaryn Thornshade",
     "Commander Elydris Stormbough"
@@ -649,7 +649,7 @@
      "part": "Part 2 - Req. Lvl 1"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Fedamius Steele III",
     "Garrison Quartermaster",
@@ -678,7 +678,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Red Mantle Quartermaster",
     "Red Mantle Quartermaster; Mayana; Jumthem"
@@ -697,7 +697,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Old Rankle",
     "an ashira scout"
@@ -716,7 +716,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Quartermaster Obaid;an ashira warrior",
     "Watch Captain Badawi"
@@ -735,7 +735,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Flerri Dawntender the Tailor",
     "Pine Brightreed"
@@ -1122,7 +1122,7 @@
      "part": "Part 2 - Req. Lvl 2 to start"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Assistant Researcher Farland",
     "Cordellius Hollmion",
@@ -1146,7 +1146,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Riff",
     "| Quest Rewards ="
@@ -1973,7 +1973,7 @@
      "part": "Part 6 - Req. Lvl 8"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Aerin Mossfang",
     "Captain Relgen Greenblade",
@@ -2538,7 +2538,7 @@
      "part": "Part 2 - Req. Lvl 5"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Kilia",
     "Leila Ghasem",
@@ -2559,7 +2559,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Drelith Vael'xirith"
    ]
@@ -2577,7 +2577,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Moon Dances",
     "N/A"
@@ -2596,7 +2596,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Squire Ryland",
     "| Related Items = Bone Chips"
@@ -2615,7 +2615,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Bree Weatherstoll",
     "|Quest Rewards ="
@@ -2634,7 +2634,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Reviver Vlarek; an Unheard bounty hunter",
     "|Quest Rewards = Sewer Sludge"
@@ -2656,7 +2656,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": []
   },
   {
@@ -2672,7 +2672,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Bones",
     "Cordellius Hollmion"
@@ -2720,7 +2720,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Jabir Ilhamar",
     "a willowisp"
@@ -2739,7 +2739,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mercenary Captain Hulg",
     "Mercenary Chard; Nerguk"
@@ -2758,7 +2758,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Ysmara velgarrith"
    ]
@@ -2776,7 +2776,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Cheikho",
     "Chompers"
@@ -2932,7 +2932,7 @@
      "part": "Cinder Beetle Breastplate"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Hult Beetlewrangler",
     "a master blacksmith"
@@ -2966,7 +2966,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a mycothane vanguard; Kholvek the Groundtaker"
    ]
@@ -3314,7 +3314,7 @@
      "part": "Part 2 Millicent's List"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Dalinder Grammanoot",
     "Jiselle Heyley",
@@ -3776,7 +3776,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Lady Tabitha",
     "Sister Marwen",
@@ -3797,7 +3797,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a shifty gnome",
     "an ashira scout; a rotting skeleton"
@@ -3867,7 +3867,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Maude Astarace",
     "| Related Items ="
@@ -3886,7 +3886,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "A Fellstone warrior",
     "Wyrdguard Oakenpine"
@@ -3905,7 +3905,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Drowned Zombies on Cube",
     "Maren Pike"
@@ -3924,7 +3924,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Njau Hansou",
     "a cultist"
@@ -3943,7 +3943,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Captain Harkan Saafir",
     "a landing lieutenant"
@@ -3962,7 +3962,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Researcher Fairgrove",
     "a Fellstone scout"
@@ -4027,7 +4027,7 @@
      ]
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elara Venn",
     "Traven Keldress"
@@ -4046,7 +4046,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Baewyn Mossfang",
     "a rabid wolf"
@@ -4067,7 +4067,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Foreman Stonehammer",
     "Taskmaster Feeka",
@@ -5590,7 +5590,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Almina Weepingwind",
     "Commander Elydris Stormbough",
@@ -5891,7 +5891,7 @@
      "part": "Part 3 - Req. Lvl 15"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Aaliyah",
     "Almina",
@@ -6362,7 +6362,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "BBrugg Mulcher",
     "Brugg Mulcher",
@@ -6388,7 +6388,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Tenebrim Tam",
     "| Related Items ="
@@ -7180,7 +7180,7 @@
      "part": "Part 2b - Req. Lvl 1 (Vauquelin path)"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Bieito Brightsmile",
     "Jaakima",
@@ -7215,7 +7215,7 @@
      "part": "Part 1"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Head Researcher Aashir",
     "a cultist"
@@ -7241,7 +7241,7 @@
      "part": "Getting the Shawl"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Fariha bint Nizar"
    ]
@@ -7268,7 +7268,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Commander Elydris Stormbough",
     "Dalinder Grammanoot",
@@ -7661,7 +7661,7 @@
      "part": "Part 2"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elrind Steele",
     "Fedamius Steel III",
@@ -7697,7 +7697,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Delilah"
    ]
@@ -7715,7 +7715,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "?",
     "Foreman Stonehammer"
@@ -8078,7 +8078,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Cheikho",
     "Fizzle Screwtape",
@@ -8132,7 +8132,7 @@
      "part": "Fungal Boots"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Leatherworker Vex",
     "a cave myconid"
@@ -8241,7 +8241,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Barkeep Glior",
     "Crowne Duval",
@@ -8263,97 +8263,12 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Lilac Latespring",
     "Scout Brightleaf",
     "Sersil Tangleroot",
     "Sporeweaver Underveil"
-   ]
-  },
-  {
-   "title": "Glinting Hollow Key Quest(dark elf version)",
-   "url": "https://monstersandmemories.miraheze.org/wiki/Glinting_Hollow_Key_Quest%28dark_elf_version%29",
-   "zone": "Scarwood",
-   "giver": "",
-   "min_level": "1",
-   "classes": "ALL",
-   "related": [
-    "Scout Brightleaf; a warped fae; a twisted fae"
-   ],
-   "rewards": [],
-   "steps": [
-    {
-     "n": 1,
-     "text": "The Start",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 2,
-     "text": "The Scout",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 3,
-     "text": "The Scales",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 4,
-     "text": "The Ancient Mushroom Powder",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 5,
-     "text": "The Hand-In",
-     "part": "",
-     "items": []
-    }
-   ],
-   "lines": [
-    {
-     "n": 1,
-     "kind": "step",
-     "text": "The Start",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 2,
-     "kind": "step",
-     "text": "The Scout",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 3,
-     "kind": "step",
-     "text": "The Scales",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 4,
-     "kind": "step",
-     "text": "The Ancient Mushroom Powder",
-     "part": "",
-     "items": []
-    },
-    {
-     "n": 5,
-     "kind": "step",
-     "text": "The Hand-In",
-     "part": "",
-     "items": []
-    }
-   ],
-   "fetched": "2026-12-11",
-   "npcs": [
-    "Scout Brightleaf; a warped fae; a twisted fae"
    ]
   },
   {
@@ -8436,7 +8351,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Scout Brightleaf; a warped fae; a twisted fae; Sporeweaver Underveil"
    ]
@@ -8726,7 +8641,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Barkeeper Tull",
     "Chef Brigit",
@@ -8747,7 +8662,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Halveth Velgarrith",
     "a goblin stone-sorter"
@@ -8799,7 +8714,7 @@
      "part": "Green Drakeling Scale Boots"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Takalea Scaletender",
     "a green drakeling"
@@ -8833,7 +8748,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items ="
    ]
@@ -8851,7 +8766,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Detective Brunsworth",
     "Reeve Thurston Winter"
@@ -8870,7 +8785,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Foreman Stonehammer",
     "a cinder worker"
@@ -8889,7 +8804,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Captain Hale",
     "N/A"
@@ -8908,7 +8823,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Gatekeeper Nusder",
     "a razorwing runt"
@@ -8927,7 +8842,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Calethra Ish"
    ]
@@ -8991,7 +8906,7 @@
      "part": "Goblin Samples"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Zalethra Drezzorith",
     "an angry cultist"
@@ -9077,7 +8992,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "A spirals deepgnome researcher;Ailis Hal'arketh;Vhaleth Hal'kareth",
     "Myal Vehear"
@@ -9111,7 +9026,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Namrek Voss; a cult attendant"
    ]
@@ -9135,7 +9050,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Aleyz Ith'vayen;a cave myconid;an enraged elemental;Jerek D'shadow",
     "Amarah Ith'vayen"
@@ -9185,7 +9100,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Laren Drin'dar",
     "a Deepgulp runt"
@@ -9615,7 +9530,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Vaslir Naiyth",
     "Vaslir Vharkith; Laeran Birchshade; Vaslir Maryn; Vaslir Kiannes; Nyxia Ak'kin; Mournful Outcast; Miral the Dark Elf; Freysia Riftrend; Belot; Senior Apprentice Syrsil"
@@ -9634,7 +9549,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Apprentice Esveth",
     "| Related Items ="
@@ -9796,7 +9711,7 @@
      "part": "Return the Recovered Items (Unconfirmed)"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blacksmith Zorvek",
     "Vhalrek Velgarrith",
@@ -9926,7 +9841,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Klavel Sul",
     "a separated skull;a spectral remnant"
@@ -9954,7 +9869,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Hult Beetlewrangler",
     "a fire beetle"
@@ -9971,7 +9886,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": []
   },
   {
@@ -10677,7 +10592,7 @@
      "part": "Part 3"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Inquisitor Selpha",
     "Jaffar Jhaym",
@@ -10780,7 +10695,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Rais Alyssum"
    ]
@@ -10798,7 +10713,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Isrothen Vael'xirith"
    ]
@@ -10814,7 +10729,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Commander Otieno"
    ]
@@ -10832,7 +10747,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mar'Tem",
     "Tora'Galdo"
@@ -10851,7 +10766,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Captain Harkan Saafir",
     "Nadim Al-Saraf"
@@ -10868,7 +10783,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": []
   },
   {
@@ -11013,7 +10928,7 @@
      "part": "Part 2 - Tailoring the Robe"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mason Steinn; Layith Kharem; Guard Iskandar; Noura the Tailor; Mira Gables; Riham",
     "a wash maiden"
@@ -11032,7 +10947,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items = Belt Strap; Damaged Belt Buckle; Metal Ingot; Repaired Belt; Repaired Belt Buckle"
    ]
@@ -11050,7 +10965,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items = Leather Sole; Repaired Boot; Thick Thread; Torn Boot"
    ]
@@ -11068,7 +10983,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items = Cloth Patch; Coarse Sewing Thread; Repaired Shirt; Ripped Shirt"
    ]
@@ -11086,7 +11001,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Fendris the Forsaken",
     "an undead poacher"
@@ -11105,7 +11020,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Little Tamsah",
     "Old Mother Roshan"
@@ -11124,7 +11039,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Biomass; Blacksmith Jerictus; Cedrius the Cutter; Dakkin the Diabolical; Davosin the Domineering; Elixa the Experimentalist; Enthraller Gnorah; Ferg the Filthy; Flashfreeze Fraegra; Flavic the Fisher; Forager Davra; Forager Frandrah; Gelmother Jiggol; Gorgeous; Gurm the Half-Woken; King Jekom the Ancient; Knuttoc Grobbins; Mother Gummer; Mucky Morgurah; Percy the Purse; Pragrok the Pickaxe; Reviver Vlarek; Sarveth the Unheard; Sethrine the Unblinking; Skizik the Schemer; Tormentor Tizzix; Underboss Vekrizin; Wikket Two-Wands; Willie the Watcher",
     "Receptionist Naleth'ra"
@@ -11250,7 +11165,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "1",
     "| Related Items = Lunar Festival Meatloaf"
@@ -11723,7 +11638,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "1",
     "1; Recipe: Blind Midden Barrier",
@@ -11747,7 +11662,7 @@
    "min_level": "1",
    "classes": "All",
    "related": [
-    "|Quest Rewards = Sewer Sludge; Recipe: Double-Bladed Retractable Prison Shiv; Recipe: Morgurah's Mask of the Stifled Snitch; Recipe: Mudfish Wraps; Recipe: Prison Gruel; Recipe: Shale Weightstone; Recipe: Sewer Survival Salve; Recipe: Boots of the Sewer Sifter; Recipe: Blind Midden Barrier; Double-Bladed Retractable Prison Shiv; Morgurah's Mask of the Stifled Snitch; Mudfish Wraps; Prison Gruel; Shale Weightstone; Sewer Survival Salve; Boots of the Sewer Sifter; Blind Midden Barrier;"
+    "|Quest Rewards = Sewer Sludge; Recipe: Double-Bladed Retractable Prison Shiv; Recipe: Morgurah's Mask of the Stifled Snitch; Recipe: Mudfish Wraps; Recipe: Prison Gruel; Recipe: Shale Weightstone; Recipe: Shale Sharpening Stone Recipe: Sewer Survival Salve; Recipe: Boots of the Sewer Sifter; Recipe: Blind Midden Barrier; Double-Bladed Retractable Prison Shiv; Morgurah's Mask of the Stifled Snitch; Mudfish Wraps; Prison Gruel; Shale Weightstone; Shale Sharpening Stone; Sewer Survival Salve; Boots of the Sewer Sifter; Blind Midden Barrier;"
    ],
    "rewards": [],
    "steps": [],
@@ -11817,10 +11732,10 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Nibs Mudknuckle",
-    "|Quest Rewards = Sewer Sludge; Recipe: Double-Bladed Retractable Prison Shiv; Recipe: Morgurah's Mask of the Stifled Snitch; Recipe: Mudfish Wraps; Recipe: Prison Gruel; Recipe: Shale Weightstone; Recipe: Sewer Survival Salve; Recipe: Boots of the Sewer Sifter; Recipe: Blind Midden Barrier; Double-Bladed Retractable Prison Shiv; Morgurah's Mask of the Stifled Snitch; Mudfish Wraps; Prison Gruel; Shale Weightstone; Sewer Survival Salve; Boots of the Sewer Sifter; Blind Midden Barrier;"
+    "|Quest Rewards = Sewer Sludge; Recipe: Double-Bladed Retractable Prison Shiv; Recipe: Morgurah's Mask of the Stifled Snitch; Recipe: Mudfish Wraps; Recipe: Prison Gruel; Recipe: Shale Weightstone; Recipe: Shale Sharpening Stone Recipe: Sewer Survival Salve; Recipe: Boots of the Sewer Sifter; Recipe: Blind Midden Barrier; Double-Bladed Retractable Prison Shiv; Morgurah's Mask of the Stifled Snitch; Mudfish Wraps; Prison Gruel; Shale Weightstone; Shale Sharpening Stone; Sewer Survival Salve; Boots of the Sewer Sifter; Blind Midden Barrier;"
    ]
   },
   {
@@ -11836,7 +11751,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mierra Willowshade",
     "a wasp drone; a wasp worker"
@@ -12003,7 +11918,7 @@
      "part": "Walkthrough"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Hull Orbel",
     "| Related Items ="
@@ -12022,7 +11937,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Lorne Whitlock",
     "Lorne Whitlock; Wenna Thurlow"
@@ -12395,7 +12310,7 @@
      "part": "Part 3 : Third Degree - Req. Lvl 5"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Chahaya Tam",
     "Chayaha Tam"
@@ -12598,7 +12513,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Apprentice Millen",
     "Ebba Dungor",
@@ -12700,7 +12615,7 @@
      ]
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elara Venn",
     "Mikra Velrane"
@@ -12720,7 +12635,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Sporeweaver Underveil",
     "a beguiled bluecap",
@@ -12781,7 +12696,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elara Venn"
    ]
@@ -12799,7 +12714,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Bones",
     "| Related Items ="
@@ -13100,7 +13015,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Buckmarr Gorstagg",
     "Marvion Hallows",
@@ -13408,7 +13323,7 @@
      "part": "Part 5"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Abbot Harrow",
     "Abbot Harrow; Acolyte Vryar; Lady Tabitha; Embalmer Tyriel",
@@ -13565,7 +13480,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "1",
     "1; Lunar Festival Sturgeon",
@@ -13587,7 +13502,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Gatekeeper Nusder",
     "Liyna Esueiruc",
@@ -14102,7 +14017,7 @@
      "part": "Part 2"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Halrinn Grimsul",
     "Thibald Burlond",
@@ -14128,7 +14043,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Ashir the Protector",
     "Brother Luka",
@@ -14148,7 +14063,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a wise elder",
     "|Quest Rewards = Wooden Bow; Wooden Claw; Wooden Club; Wooden Dagger; Wooden Scythe; Wooden Sword"
@@ -14167,7 +14082,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Fadila",
     "Farmer Ammar"
@@ -14258,7 +14173,7 @@
      "part": "Part 2 - The one that got away"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Corporal Theodora",
     "Lieutenant Jarovik Holt"
@@ -14280,7 +14195,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "A poacher bruiser",
     "A poacher herbalist",
@@ -14311,7 +14226,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Gazer",
     "Veylith the Frosttongue"
@@ -14330,7 +14245,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Kalessa Velgarrith",
     "|Quest Rewards = (exp); (money:10)"
@@ -14349,7 +14264,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Tust Brookturner",
     "| Related Items ="
@@ -15126,7 +15041,7 @@
      "part": "Part 4 - Req. Lvl 8"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Captain Greenblade",
     "Captain Relgan Greenblade",
@@ -15666,7 +15581,7 @@
      "part": "Part 3 - Req. Level ?? (Got it at 8, could be earlier)"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Assistant Researcher Nimvari",
     "Fedamius Steele III",
@@ -15690,7 +15605,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Commander Otieno"
    ]
@@ -15708,7 +15623,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Jory Fennick",
     "Ysmara velgarrith"
@@ -15727,7 +15642,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Swarmcaller Skarr'Vokk; Old Gholruun"
    ]
@@ -15838,7 +15753,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blurgh the Blind",
     "Brekka the Big Boss; Forager Frandrah"
@@ -15963,7 +15878,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Skizik the Schemer"
    ]
@@ -15990,7 +15905,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blurgh the Blind",
     "Sethrine the Unblinking"
@@ -16009,7 +15924,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Coralin the Covetous; Tormenter Tizzix"
    ]
@@ -16055,6 +15970,12 @@
      "text": "Blurgh the Blind says,",
      "part": "Dialogue",
      "items": []
+    },
+    {
+     "n": 6,
+     "text": "Blurgh the Blind says",
+     "part": "Dialogue",
+     "items": []
     }
    ],
    "lines": [
@@ -16092,9 +16013,16 @@
      "text": "Blurgh the Blind says,",
      "part": "Dialogue",
      "items": []
+    },
+    {
+     "n": 6,
+     "kind": "step",
+     "text": "Blurgh the Blind says",
+     "part": "Dialogue",
+     "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Travel Guide Turglek"
    ]
@@ -16121,7 +16049,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blurgh the Blind",
     "Forager Davra"
@@ -16259,7 +16187,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mernah the Muddled; Enthraller Gnorah; Blurgh the Blind"
    ]
@@ -16277,7 +16205,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blurgh the Blind",
     "Wembit the Wandmaker; Wikket Two-Wands"
@@ -16587,7 +16515,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Corporal Theodora",
     "Karif Jamah",
@@ -17282,7 +17210,7 @@
      "part": "Part 4c - The Plan"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elyndiir Nightsade",
     "Elyndiir Nightshade",
@@ -18258,7 +18186,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Albrecht",
     "Captain Eilionoir",
@@ -18290,7 +18218,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items =",
     "| Start Zone = underdocks"
@@ -18350,7 +18278,7 @@
      "part": "Scarab Shell Shield"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Hult Beetlewrangler",
     "a dunes scarab"
@@ -18682,7 +18610,7 @@
      "part": "Part 4 - Req. Lvl none(?) just a turn in for the tunic reward"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Brazzic Durraim",
     "Brazzic Durraim Noel Klares",
@@ -18968,7 +18896,7 @@
      "part": "Part 4 - Req. Lvl 13"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Father Fyod",
     "Father General Lorak",
@@ -19088,7 +19016,7 @@
      "part": "Part 6 -"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Varilis Thornvine",
     "a mischievous faerie",
@@ -19112,7 +19040,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Errol Shrewtender",
     "| Related Items = Bone Chips"
@@ -19135,7 +19063,7 @@
    ],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Picci Manifold"
    ]
@@ -19153,7 +19081,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Polietta Two-tone",
     "a black widow; an elder widow"
@@ -19195,7 +19123,7 @@
      ]
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Warden Neh'Ma"
    ]
@@ -19240,7 +19168,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a priest of the Matswar",
     "a rotting skeleton"
@@ -19257,7 +19185,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a master blacksmith"
    ]
@@ -19802,7 +19730,7 @@
      "part": "Part 2 - Req. Lvl 5"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Buckmarr Gorstagg",
     "Jaffar Jhaym",
@@ -19823,7 +19751,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blurgh the Blind; Percy the Purse; Sproggets Bedsprings"
    ]
@@ -19841,7 +19769,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Glaeron Kes'tel",
     "a Deepgulp warrior"
@@ -19860,7 +19788,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Sereth Vael'xirith"
    ]
@@ -19878,7 +19806,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Quilla Dorn",
     "Quilla Dorn; a mold beetle"
@@ -20051,7 +19979,7 @@
      "part": "Return the Package to Senior Apprentice Syrsil"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Senior Apprentice Syrsil",
     "Senior Apprentice Syrsil; Vaslir Vharkith; Belot; Freysia Riftrend"
@@ -20070,7 +19998,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Thanetal",
     "Unknown"
@@ -20089,7 +20017,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "| Related Items ="
    ]
@@ -20109,7 +20037,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Gemfog",
     "Jorvan Ironfist",
@@ -20130,7 +20058,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "a crocodile breeder"
    ]
@@ -20146,7 +20074,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Chaplain Cranely"
    ]
@@ -20286,7 +20214,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "A Deepcut overseer",
     "Elara Venn",
@@ -20436,7 +20364,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Custodian Merique",
     "Kalessa Velgarrith"
@@ -20455,7 +20383,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Everett Graves",
     "an escaped minion"
@@ -20474,7 +20402,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Wim Coppersett; Pell Ruddock"
    ]
@@ -20492,7 +20420,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Guard Darek",
     "| Related Items = Small Storage Box Vial of Flammable Oil Box of Oils"
@@ -20578,7 +20506,7 @@
      "items": []
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Mayana",
     "an ashira shapeshifter"
@@ -20597,7 +20525,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elara Venn",
     "Mikra Velrane"
@@ -20681,7 +20609,7 @@
      "part": "Part 3 - Math? I hate math"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Sproggets Bedsprings",
     "Tig Pebblebank"
@@ -20700,7 +20628,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Squeaker",
     "| Related Items = Bloody Finger"
@@ -21928,7 +21856,7 @@
      "part": "Part 3 for Beastmaster/Fighter - More business with the Deepcut - Req. Level 8+"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Blacksmith Hargrul",
     "Elara Venn",
@@ -21955,7 +21883,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Layla Faraj",
     "Nerida Thinblade",
@@ -22027,7 +21955,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Ayip",
     "Guard Atep",
@@ -22045,7 +21973,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Warden Neh'Ma"
    ]
@@ -22221,7 +22149,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Draznax",
     "Warerats in Underdocks"
@@ -22240,7 +22168,7 @@
    "rewards": [],
    "steps": [],
    "lines": [],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Poacher Wilna",
     "Tessa Kentwell"
@@ -23016,7 +22944,7 @@
      "part": "Part 3 - Req. Lvl TBD (above 16)"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Adimah Starseeker",
     "Domas Starseeker",
@@ -23452,7 +23380,7 @@
      "part": "Part 1 - Req. Lvl 1"
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Elara Venn",
     "Marshal Harding",
@@ -23589,7 +23517,7 @@
      "part": ""
     }
    ],
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "npcs": [
     "Forge Master Durthir; Tailor Thaddeus; Leathersmith Visali",
     "Matheus Griswald",
